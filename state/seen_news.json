@@ -2,6 +2,7 @@
   "sources": {
     "cucuta": {
       "seen_urls": [
+        "https://cucuta.gov.co/audiencia-publica-articulo-223-ley-1801-de-2016-querella-unificadas-rad-178-319-2025/",
         "https://cucuta.gov.co/suspension-del-servicio-de-radicacion-presencial-en-jornada-de-la-tarde-viernes-18-de-diciembre-atencionnormal-en-jornada-de-la-manana/",
         "https://cucuta.gov.co/notificacion-por-aviso-comisaria-de-familia-casa-de-justicia-la-libertad-2/",
         "https://cucuta.gov.co/notificacion-por-aviso-comisaria-de-familia-casa-de-justicia-la-libertad/",
@@ -168,7 +169,7 @@
         "https://cucuta.gov.co/construccion-de-box-culvert-fortalece-la-estabilidad-vial-en-el-barrio-gaitan/",
         "https://cucuta.gov.co/alcaldia-habilita-nuevo-canal-para-solicitar-brigadas-del-sisben/"
       ],
-      "updated_at_utc": "2026-12-19T14:17:53Z"
+      "updated_at_utc": "2026-12-19T19:09:01Z"
     },
     "mintic_convocatorias": {
       "seen_urls": [
@@ -192,10 +193,11 @@
         "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/326747:Ministerio-TIC-lanza-convocatoria-para-llevar-Internet-gratuito-a-1-180-escuelas-rurales-en-municipios-PDET-a-traves-de-Findeter-S-A",
         "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/326690:ISP-podran-participar-de-la-primera-convocatoria-para-llevar-Internet-fijo-a-hogares-de-estratos-1-y-2-en-6-departamentos"
       ],
-      "updated_at_utc": "2026-12-19T14:17:53Z"
+      "updated_at_utc": "2026-12-19T19:09:01Z"
     },
     "mintic_noticias": {
       "seen_urls": [
+        "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442833:Gobierno-nacional-impone-sanciones-millonarias-a-operadores-moviles",
         "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442830:MinTIC-lanza-Mundo-TIC-revista-digital-que-acerca-la-tecnologia-y-la-innovacion-a-los-colombianos",
         "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442822:El-MinTIC-aprobo-42-solicitudes-de-permisos-de-uso-del-espectro-radioelectrico-a-empresas-de-diferentes-regiones-del-pais",
         "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/442820:Instaurado-el-Consejo-Asesor-del-Servicio-de-Radioaficionados",
@@ -840,8 +842,8 @@
         "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/426256:PSO-de-asignacion-de-permisos-de-uso-del-espectro-radioelectrico-surte-la-etapa-de-pluralidad-de-interesados",
         "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/426251:MinTIC-avanza-en-la-modernizacion-de-los-servicios-postales-de-pago-para-reducir-brechas-sociales-y-digitales"
       ],
-      "updated_at_utc": "2026-12-19T14:17:53Z"
+      "updated_at_utc": "2026-12-19T19:09:01Z"
     }
   },
-  "updated_at_utc": "2026-12-19T14:17:53Z"
+  "updated_at_utc": "2026-12-19T19:09:01Z"
 }
